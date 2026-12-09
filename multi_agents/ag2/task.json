@@ -1,0 +1,19 @@
+{
+  "query": "Is AI in a hype cycle?",
+  "max_sections": 3,
+  "max_revisions": 3,
+  "publish_formats": {
+    "markdown": true,
+    "pdf": true,
+    "docx": true
+  },
+  "include_human_feedback": false,
+  "follow_guidelines": false,
+  "model": "gpt-4o",
+  "guidelines": [
+    "报告必须使用 APA 格式",
+    "每个子章节都必须通过超链接提供支持性来源；如果没有可用来源，请删除该子章节，或将其改写为上一章节的一部分",
+    "报告必须使用简体中文撰写"
+  ],
+  "verbose": true
+}

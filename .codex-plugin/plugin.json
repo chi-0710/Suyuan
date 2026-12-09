@@ -1,0 +1,20 @@
+{
+  "name": "suyuan",
+  "version": "0.1.0",
+  "description": "Autonomous deep research from Codex via MCP",
+  "author": {
+    "name": "chi"
+  },
+  "keywords": [
+    "mcp",
+    "codex"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Suyuan",
+    "shortDescription": "Autonomous deep research from Codex via MCP",
+    "longDescription": "An autonomous agent that conducts deep research on any data using any LLM providers.",
+    "category": "Research"
+  },
+  "skills": "./skills/"
+}

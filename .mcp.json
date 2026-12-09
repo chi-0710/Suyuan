@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "suyuan": {
+      "command": "uvx",
+      "args": [
+        "suyuan"
+      ]
+    }
+  }
+}
